@@ -1,5 +1,5 @@
 context:
-  version: "1.13.2"
+  version: "1.14.0"
 
 package:
   name: rfdetr
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/r/rfdetr/rfdetr-${{ version }}.tar.gz
-  sha256: d48bf837735a0020d1561f58d1a050dbf25387f7e630245677e95db85cf0a20d
+  sha256: 55cb3c13079eb5810e1522eabd6a89c1d8965d855e0b3e0f8420db142e8e3f01
 
 build:
   noarch: python
@@ -22,13 +22,13 @@ requirements:
     - wheel
   run:
     - python >=${{ python_min }}
-    - pytorch >=2.2.0
-    - torchvision >=0.17.0
+    - pytorch >=2.5.0
+    - torchvision >=0.20.0
     - tqdm
     - numpy
     - pillow >=11.0
     - pydantic >=2.0,<3
-    - supervision >=0.29.0
+    - supervision >=0.34.0
     - requests
     - pydeprecate >=0.12,<0.17
 
