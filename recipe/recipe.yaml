@@ -1,5 +1,5 @@
 context:
-  version: "1.13.2"
+  version: "1.14.1"
 
 package:
   name: rfdetr
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/r/rfdetr/rfdetr-${{ version }}.tar.gz
-  sha256: d48bf837735a0020d1561f58d1a050dbf25387f7e630245677e95db85cf0a20d
+  sha256: 4bc35017cb875ca180b12faeebcd7b2b1e998589a17eaed935469e349a2813fd
 
 build:
   noarch: python
